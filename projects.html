@@ -1,0 +1,71 @@
+<!DOCTYPE>
+<html>
+<head> 
+
+	<title>Farid Nait-Abdesselam</title>
+
+ <meta name="Farid Nait-Abdesselam" content="Farid Nait-Abdesselam" />
+ <meta charset="UTF-8">
+
+<link href="styles/defaultstyle.css" rel="stylesheet" media="screen" />
+<link href="styles/cuheader.css" rel="stylesheet" media="screen" />
+
+ 	<!-- JQuery JS -->
+	<script src="scripts/jquery/jquery-2.1.3.min.js"></script>
+
+	
+	<!-- Angular JS -->
+	<script src="scripts/angular/angular.min.js"></script>
+	<script src="scripts/angular/angular-translate.min.js"></script>
+ 
+	<!-- CUSTOME JS -->
+
+
+</head>
+<body ng-app="">
+<div id="container">
+
+<!--logo goes Here-->
+<div ng-include src="'views/header.html'"></div>
+
+
+
+	<div id="wrapper">
+
+		<!-- banner goes here-->
+		<div ng-include src="'views/banner.html'"></div>
+
+
+		<!--ng include nav goes here-->
+		<div ng-include src="'views/nav.html'"></div>
+	
+
+
+		<div id="page">
+			<div id="content">
+
+				<!--include the side bar here-->
+				<div ng-include src="'views/sidebar.html'"></div>
+				
+
+				<!--the content of this pages goes here-->
+			<div ng-include src="'views/projects.html'"></div>
+	
+
+
+			</div>
+		</div>
+	</div>
+
+
+	<!--include the footer here-->
+	<div ng-include src="'views/footer.html'"></div>
+	
+
+
+</div>
+
+
+
+</body>
+</html>

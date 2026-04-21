@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Double-blind venues (Conferences & Journals)</title>
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#121a33;
+      --text:#e8ecff;
+      --muted:#b9c2ff;
+      --link:#8fb3ff;
+      --border:rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1000px 500px at 10% 0%, rgba(143,179,255,.25), transparent 60%),
+                  radial-gradient(900px 500px at 100% 10%, rgba(185,194,255,.18), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.45;
+    }
+    header{
+      max-width:1100px;
+      margin:0 auto;
+      padding:40px 20px 18px;
+    }
+    h1{margin:0 0 10px; font-size:28px; letter-spacing:.2px}
+    p{margin:0 0 14px; color:var(--muted)}
+    main{
+      max-width:1100px;
+      margin:0 auto;
+      padding:0 20px 50px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:16px;
+    }
+    @media (min-width: 980px){
+      main{grid-template-columns: 1fr 1fr;}
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:18px 18px 10px;
+      backdrop-filter: blur(6px);
+    }
+    .card h2{
+      margin:0 0 10px;
+      font-size:18px;
+      color:var(--text);
+    }
+    ul{margin:0; padding-left:18px}
+    li{margin:10px 0; color:var(--muted)}
+    a{color:var(--link); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .pill{
+      display:inline-block;
+      font-size:12px;
+      padding:2px 10px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      color:var(--muted);
+      margin-left:8px;
+      vertical-align:middle;
+      white-space:nowrap;
+    }
+    footer{
+      max-width:1100px;
+      margin:0 auto;
+      padding:10px 20px 40px;
+      color:var(--muted);
+      font-size:12px;
+    }
+    .note{
+      margin-top:10px;
+      padding:10px 12px;
+      border:1px dashed var(--border);
+      border-radius:12px;
+      color:var(--muted);
+      font-size:13px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Double-Blind Venues: Conferences & Journals</h1>
+    <p>
+      A set of well-known venues commonly run with double-blind (or strongly anonymized) review.<br/>
+      <!--Always confirm the current CFP / author guidelines before submission. -->
+    </p>
+    <!--div class="note">
+      Tip: If you want this embedded into an existing site, copy just the <strong>&lt;main&gt;...&lt;/main&gt;</strong>
+      section and keep your own global CSS.
+    </div-->
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Security & Privacy Conferences</h2>
+      <ul>
+        <li><a href="https://www.ieee-security.org/TC/SP-Index.html" target="_blank" rel="noopener">IEEE Symposium on Security and Privacy (IEEE S&amp;P / “Oakland”)</a></li>
+        <li><a href="https://www.usenix.org/conference/usenixsecurity26" target="_blank" rel="noopener">USENIX Security Symposium</a> <span class="pill">USENIX</span></li>
+        <li><a href="https://www.sigsac.org/ccs.html" target="_blank" rel="noopener">ACM Conference on Computer and Communications Security (ACM CCS)</a> <span class="pill">SIGSAC</span></li>
+        <li><a href="https://www.ndss-symposium.org/" target="_blank" rel="noopener">Network and Distributed System Security Symposium (NDSS)</a></li>
+        <li><a href="https://petsymposium.org/" target="_blank" rel="noopener">Privacy Enhancing Technologies Symposium (PETS / PoPETs)</a></li>
+        <li><a href="https://eurosp2026.ieee-security.org/" target="_blank" rel="noopener">IEEE European Symposium on Security and Privacy (EuroS&amp;P)</a> <span class="pill">IEEE</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>ML / AI Conferences</h2>
+      <ul>
+        <li><a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS (Neural Information Processing Systems)</a></li>
+        <li><a href="https://icml.cc/" target="_blank" rel="noopener">ICML (International Conference on Machine Learning)</a></li>
+        <li><a href="https://iclr.cc/" target="_blank" rel="noopener">ICLR (International Conference on Learning Representations)</a></li>
+        <li><a href="https://aaai.org/conference/aaai/" target="_blank" rel="noopener">AAAI Conference on Artificial Intelligence (AAAI)</a></li>
+        <li><a href="https://www.ijcai.org/" target="_blank" rel="noopener">International Joint Conference on Artificial Intelligence (IJCAI)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Systems / Networking Conferences</h2>
+      <ul>
+        <li><a href="https://sosp.org/" target="_blank" rel="noopener">ACM Symposium on Operating Systems Principles (SOSP)</a></li>
+        <li><a href="https://www.usenix.org/conference/osdi26" target="_blank" rel="noopener">USENIX Symposium on Operating Systems Design and Implementation (OSDI)</a></li>
+        <li><a href="https://www.usenix.org/conference/nsdi26" target="_blank" rel="noopener">USENIX Symposium on Networked Systems Design and Implementation (NSDI)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Data Management Conferences</h2>
+      <ul>
+        <li><a href="https://sigmod.org/" target="_blank" rel="noopener">ACM SIGMOD (Management of Data)</a></li>
+        <li><a href="https://www.vldb.org/" target="_blank" rel="noopener">VLDB (Very Large Data Bases)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Security / Privacy Journals</h2>
+      <ul>
+        <li><a href="https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security" target="_blank" rel="noopener">IEEE Transactions on Information Forensics and Security (TIFS)</a></li>
+        <li><a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener">ACM Transactions on Privacy and Security (TOPS)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Networking / Systems Journals</h2>
+      <ul>
+        <li><a href="https://dl.acm.org/journal/ton" target="_blank" rel="noopener">IEEE/ACM Transactions on Networking (ToN)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>ML / AI Journals</h2>
+      <ul>
+        <li><a href="https://www.jmlr.org/" target="_blank" rel="noopener">Journal of Machine Learning Research (JMLR)</a></li>
+        <li><a href="https://link.springer.com/journal/10994" target="_blank" rel="noopener">Machine Learning (Springer)</a></li>
+        <li><a href="https://cis.ieee.org/publications/t-neural-networks-and-learning-systems" target="_blank" rel="noopener">IEEE Transactions on Neural Networks and Learning Systems (TNNLS)</a></li>
+        <li><a href="https://aij.ijcai.org/" target="_blank" rel="noopener">Artificial Intelligence Journal (AIJ)</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Programming Languages Journals</h2>
+      <ul>
+        <li><a href="https://dl.acm.org/journal/toplas" target="_blank" rel="noopener">ACM Transactions on Programming Languages and Systems (TOPLAS)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Last updated: Dec. 2025. <br/>
+    Policies can change. Verify on the venue’s CFP / author instructions before submitting.
+  </footer>
+</body>
+</html>

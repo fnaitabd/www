@@ -1,0 +1,331 @@
+@charset "utf-8";
+/* CSS Document */
+
+a:link, a:visited {
+	text-decoration:none;
+	color:#065388;
+}
+a:hover {
+	color:#990000;	
+}
+a.current:link, a.current:visited {
+	color:#111;
+	font-weight:bold;
+}
+img { border:none; }
+
+body {
+	margin:0;
+	padding:0;
+	background-color:#888;
+	color:#333;
+	font-family:"Lucida Sans Unicode", "Lucida Grande", Arial, Helvetica, sans-serif;
+}
+
+#container {
+	width:900px;
+	margin:auto;
+	font-size:12px;
+	position: relative;
+}
+
+#container h3{
+	font-size:12px;
+}
+
+
+#ucb {
+}
+#wrapper {
+ box-shadow: 0 0 5px #666;
+ -webkit-box-shadow: 0 0 5px #666;
+ -moz-box-shadow: 0 0 5px #666;
+	overflow:hidden;
+
+}	
+#banner {
+	color:#FFF;
+	padding:0px;
+	background-color:#FFF;
+	margin:0; 
+	/*height:10px;*/
+	background-image: url(../images/cuphoto.jpg);
+}
+
+h1 {
+	margin-left: 20px;
+	font-weight: normal;
+	font-size:12px;
+	line-height: 50%
+}
+
+#banner p {
+	/* margin:0; */
+	/*text-transform: uppercase;*/
+	font-size:12px;
+}
+
+
+#nav {
+      /*background:#222;*/
+      background:#223;
+   overflow:hidden;
+   height: 30px;
+}
+#nav ul {
+   list-style:none;
+   margin:0;
+   padding:0;
+}
+#nav ul li {
+   display:inline;
+   float:left;
+   list-style:none;
+   padding:0;
+   margin-left:0px;
+  
+}
+#nav ul li a {
+   display:block;
+   margin:0;
+   padding:0px 20px;
+   color:#ffa;
+   text-decoration:none;
+   line-height:30px;
+font-size:12px;
+
+}
+#nav ul li a:hover {
+   background:#fff;
+   color:#333;
+
+
+}
+#page {
+	background-color:#FFF;
+	overflow:auto;
+	padding:15px 0;
+	clear: both;
+	/*
+	-moz-border-radius-bottomleft:10px;
+	-webkit-border-bottom-left-radius:10px;
+	-moz-border-radius-bottomright:10px;
+	-webkit-border-bottom-right-radius:10px;
+	*/
+}
+#sidebar {
+	min-width:210px;
+	margin:10px 20px;
+	float:right;
+	line-height:140%;
+	background-color:#EEE;
+	border: 1px solid #E5E5E5;
+}
+
+#sidebar h3, #sidebar p {
+	padding:0 5px;
+}
+
+#content {
+	margin-top:0px;
+	margin-bottom:0px;
+	margin-left:20px;
+	margin-right:20px;
+	line-height:150%;
+}
+#footer {
+	padding:20px;	
+	overflow:auto;
+	color:#FFF;
+	font-size:100%;
+	text-align:right;
+}
+#footer img {
+	float:left; 
+	margin-right:20px;
+}
+
+h2 {
+	margin-top:0px;
+	margin-bottom:0px;
+	color:#494949;
+	font-weight:normal;
+	font-size:200%;
+}
+
+.right {
+	float:right;
+	margin: 0 0 20px 20px;
+}
+.left {
+	float:left;
+	margin:0 20px 20px 0;
+}
+
+#contentbar {
+	width:210px;
+	margin-top: 10px;
+	margin-right: 20px;
+	margin-bottom: 0;
+	margin-left: 0px;
+	float:left;
+	line-height:150%;
+	background-color:#EEE;
+	border: 1px solid #E5E5E5;
+}
+
+#contentbar , #contentbar p {
+	padding:0 10px;
+font-size:12px;
+
+}
+#fac_photo {margin-left:auto; margin-right:auto; display:block; padding:10px;}
+
+#page {
+	
+	/*
+	-moz-border-radius-bottomleft:5px;
+	-webkit-border-bottom-left-radius:5px;
+	-moz-border-radius-bottomright:5px;
+	-webkit-border-bottom-right-radius:5px;
+	*/
+	 
+	-moz-border-radius-bottomleft:10px;
+	-webkit-border-bottom-left-radius:10px;
+	-moz-border-radius-bottomright:10px;
+	-webkit-border-bottom-right-radius:10px;
+	
+}
+#banner p {padding-left:1em}
+/* uncomment the specific line to hide the content div on specific pages */
+/* .contentbar1 {display:none}  */
+ .contentbar2 {display:none}  
+ 
+ #table strong{
+font-size: 12px;
+ }
+ #table tr{
+font-size:12px;	
+}
+
+ #table h4{
+font-size:12px;	
+}
+
+#ul li{
+font-size:12px;	
+
+
+}
+#download img{
+	width:12px;
+	height:12px;
+
+}
+
+ul,li{
+	
+	margin: 0px 0 5px 0;
+	margin-left:-5px;
+}
+ul,ol{margin-left:-5px;}
+
+/* .contentbar3 {display:none}  */
+/* .contentbar4 {display:none}  */
+/* .contentbar5 {display:none}  */
+
+/* ===== Research page (cards/boxes) ===== */
+.research-intro{
+    background:#FFF;
+    border:1px solid #E5E5E5;
+    padding:12px 14px;
+    margin:0 0 15px 0;
+    overflow:auto;
+}
+.research-tags{
+    margin-top:10px;
+}
+.research-tag{
+    display:inline-block;
+    border:1px solid #E5E5E5;
+    background:#FFF;
+    padding:2px 10px;
+    margin:3px 6px 0 0;
+    border-radius:12px;
+    font-size:12px;
+    color:#333;
+}
+
+.research-grid{
+    overflow:auto;
+    margin:0;
+}
+
+.research-card{
+    background:#FFF;
+    border:1px solid #E5E5E5;
+    padding:12px 14px;
+    margin:0 0 15px 0;
+    box-sizing:border-box;
+    box-shadow: 0 0 4px #ddd;
+    -webkit-box-shadow: 0 0 4px #ddd;
+    -moz-box-shadow: 0 0 4px #ddd;
+}
+
+.research-card.half{
+    float:left;
+    width:49%;
+    margin-right:2%;
+    box-sizing:border-box;
+}
+
+.research-card.half:nth-child(2n){
+    margin-right:0;
+}
+
+.research-card h3{
+    margin:0 0 6px 0;
+    font-size:14px;
+    color:darkred;
+}
+
+.research-card p{
+    margin:0;
+    text-align:justify;
+}
+
+.research-card img.topic-ill{
+    float:right;
+    margin-left:12px;
+    width:180px;
+    height:auto;
+}
+
+.research-students{
+    margin-top:10px;
+    padding-top:8px;
+    border-top:1px dashed #E5E5E5;
+    font-size:12px;
+    line-height:140%;
+}
+
+.research-logos{
+    text-align:center;
+}
+.research-logos img{
+    height:50px;
+    margin:8px 10px;
+    width:auto;
+}
+
+/* Responsive: stack cards on small screens */
+@media (max-width: 900px){
+    #container{ width:95%; }
+    .research-card.half{
+        float:none;
+        width:auto;
+        margin-right:0;
+    }
+    .research-card img.topic-ill{ width:160px; }
+}
+
